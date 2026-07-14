@@ -1,13 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Project 1</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Converter</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Project 1</h1>
-  <p>This is a simple GitHub Pages preview site for the repository.</p>
-  <p>Visit the repo on GitHub for the source files.</p>
+    <div class="container">
+        <h1>Unit Converter</h1>
+
+        <input type="number" id="value" placeholder="Enter a number">
+
+        <select id="conversion">
+            <option value="kmToMi">Kilometers → Miles</option>
+            <option value="miToKm">Miles → Kilometers</option>
+        </select>
+
+        <button type="button" onclick="convertUnit()">Convert</button>
+
+        <h2 id="result">Result will appear here.</h2>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
