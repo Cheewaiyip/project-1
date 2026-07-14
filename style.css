@@ -38,13 +38,14 @@ select {
 
 button {
   border: 0;
-  background: #2563eb;
+  /* Swapped the original blue button color for light green. */
+  background: #86efac;
   color: #fff;
   cursor: pointer;
 }
 
 button:hover {
-  background: #1d4ed8;
+  background: #4ade80;
 }
 
 #result {
